@@ -52,3 +52,10 @@ You operate Git through the Anaconda command line. In the directory your reposit
 - `git branch`: Lists all branches in the repository.
 - `git checkout <branch_name>`: Switches to the specified branch.
 - `git merge <branch_name>`: Combines changes from the specified branch into the current branch.
+
+
+## Additional Resources
+
+These introductory resources may be useful for getting the hang of Git and GitHub!
+
+- [Git and Github for Poets (YouTube Playlist)](https://youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV&si=-OhfkOtUf5eeVyL6)
