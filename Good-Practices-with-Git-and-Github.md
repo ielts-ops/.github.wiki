@@ -1,6 +1,4 @@
-# Good Practices for Beginners
-
-Welcome to [Your Organization]! As you embark on your journey with Git and GitHub, adopting good practices is essential for a smooth and collaborative development experience. Here are some fundamental practices to keep in mind:
+Welcome to our humble Github. As you embark on your journey with Git and GitHub, adopting good practices is essential for a smooth and collaborative development experience. Here are some fundamental practices to keep in mind:
 
 ## Working on Branches
 
