@@ -24,24 +24,31 @@ Congratulations! You've just created your first repository on GitHub.
 ## Option 1: If it's an existing project...
 
 1. In Anaconda Command Line, navigate to the directory of your project.
+
 2. Initialize it as a Git repository using the following commands:
+
 ```bash
 git init
 git branch -m main
 git remote add origin <url of your GitHub repo>
 git pull origin main
 ```
+
 4. Check and update the .gitignore file if needed. For example, if you project has Excel files such as "Sensitive Customer Data.xlsx", you may wish to add the line *.xlsx to your .gitignore. This means when you upload (push) your files, these won't be included.
+
 5. Run the following commands:
+
 ```bash
 git add .
 git commit -m "Initial commit"
 ```
    This will add all your files to the repository (except the ones listed in .gitignore).
+
 6. Run the following command to push the repo to the main remote repository:
-       ```bash
-       git push origin main
-       ```
+
+```bash
+git push origin main
+```
 
 ## Option 2: Cloning Your Repository Locally
 
