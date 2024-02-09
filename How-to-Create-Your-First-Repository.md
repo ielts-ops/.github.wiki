@@ -6,6 +6,10 @@ Before you begin, be sure to follow the instructions on signing up to GitHub and
 
 ## Step 1: Creating a Repository on GitHub
 
+A repository is like a digital folder that stores all the important files and information for a particular project. It's a centralized place where different people working on a project can keep their work organized and up-to-date. Imagine it as a shared space where everyone can contribute, access, and track changes to the project. Whether it's code for a software program, documents for a report, or even images for a website, a repository ensures that everyone involved can collaborate efficiently and find the most recent version of the project in one convenient location.
+
+Follow these steps to create your first repo.
+
 1. **Sign in to GitHub:**
    - If you don't have a GitHub account, [sign up here](https://github.com/join).
 
@@ -21,36 +25,43 @@ Before you begin, be sure to follow the instructions on signing up to GitHub and
 
 Congratulations! You've just created your first repository on GitHub.
 
-## Option 1: If it's an existing project...
+## Step 2: Initializing Your Project Folder
 
-1. In Anaconda Command Line, navigate to the directory of your project.
+If your project already exists, you'll want to add these project files to your new repository. The way to do this is to first tell Git that you want your project directory to be a repository, then link it to the remote repository you've just created.
 
-2. Initialize it as a Git repository using the following commands:
+1. In Anaconda Command Line, navigate to the directory of your project. You navigate with the command `cd` followed by the folder name, e.g. `cd Users\freemx\Documents\Coding`
 
-```bash
-git init
-git branch -m main
-git remote add origin <url of your GitHub repo>
-git pull origin main
-```
+2. You tell Git this is going to be a repository by _initializing_ it. Initialize it as a Git repository using the following commands:
+
+   ```bash
+   git init
+   git branch -m main
+   git remote add origin <https://github.com/ielts-ops/your-new-repository.git>
+   git pull origin main
+   ```
+
+Be sure to replace the URL with the URL of your newly created repository. This can be found on your repository page by clicking the big green 'Code' button.
+
+3. If this is the first time time you've used Git and GitHub, at this point a window should appear asking you to select a credential manager. Select 'manager' (the bottom option) and check 'always use this'. This should take you to a page where you can authenticate this connection between Git and GitHub. You will only need to do this once.
 
 4. Check and update the .gitignore file if needed. For example, if you project has Excel files such as "Sensitive Customer Data.xlsx", you may wish to add the line *.xlsx to your .gitignore. This means when you upload (push) your files, these won't be included.
 
 5. Run the following commands:
 
-```bash
-git add .
-git commit -m "Initial commit"
-```
+   ```bash
+   git add .
+   git commit -m "Initial commit"
+   ```
+   
    This will add all your files to the repository (except the ones listed in .gitignore).
 
 6. Run the following command to push the repo to the main remote repository:
 
-```bash
-git push origin main
-```
+   ```bash
+   git push origin main
+   ```
 
-## Option 2: Cloning Your Repository Locally
+## Step 2: Cloning Your Repository Locally
 
 1. **Get the Repository URL:**
    - On your GitHub repository page, click the "Code" button, and copy the repository URL.
