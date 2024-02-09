@@ -33,10 +33,10 @@ git pull origin main
 ```
 4. Check and update the .gitignore file if needed. For example, if you project has Excel files such as "Sensitive Customer Data.xlsx", you may wish to add the line *.xlsx to your .gitignore. This means when you upload (push) your files, these won't be included.
 5. Run the following commands:
-       ```bash
-       git add .
-       git commit -m "Initial commit"
-       ```
+```bash
+git add .
+git commit -m "Initial commit"
+```
    This will add all your files to the repository (except the ones listed in .gitignore).
 6. Run the following command to push the repo to the main remote repository:
        ```bash
