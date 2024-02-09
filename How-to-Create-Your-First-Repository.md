@@ -11,15 +11,54 @@ Before you begin, be sure to follow the instructions on signing up to GitHub and
 
 2. **Create a New Repository:**
    - On the GitHub homepage, click the "+" sign in the top right corner and select "New repository."
-   - Click on 'owner' and select 'ielts_ops'.
-   - Name your repository and add a brief description. To help us organise our projects, we suggest putting your team name first in the name - e.g. 'trial-testing-scores-converter'
-   - Be sure to select private - this means it's only accessible to people in our organisation.
-   - You can create a 'README' and a '.gitignore' either now or later - for now, it's not important.
+   - Click on "Owner" and select "ielts-ops".
+   - Name your repository and add a brief description. To help us organise our projects, we suggest putting your team first in the name - e.g. "trial-testing-scores-converter".
+   - Be sure to select "private" - this means it's only accessible to people in our organisation.
+   - You have the option for GitHub to create a 'README' file and a '.gitignore' file now. Unless you already have either of these, under 'Initialize this repository with...' check the box to create a README, and you can select a pre-made template for Python repositories under for .gitignore.
 
 3. **Create Repository:**
    - Click the green "Create repository" button.
 
 Congratulations! You've just created your first repository on GitHub.
+
+## Option 1: If it's an existing project...
+
+1. In Anaconda Command Line, navigate to the directory of your project.
+2. Initialize it as a Git repository using the following commands:
+       ```bash
+       git init
+       git branch -m main
+       git remote add origin <url of your GitHub repo>
+       git pull origin main
+       ```
+4. Check and update the .gitignore file if needed. For example, if you project has Excel files such as "Sensitive Customer Data.xlsx", you may wish to add the line *.xlsx to your .gitignore. This means when you upload (push) your files, these won't be included.
+5. Run the following commands:
+       ```bash
+       git add .
+       git commit -m "Initial commit"
+       ```
+   This will add all your files to the repository (except the ones listed in .gitignore).
+6. Run the following command to push the repo to the main remote repository:
+       ```bash
+       git push origin main
+       ```
+
+## Option 2: Cloning Your Repository Locally
+
+1. **Get the Repository URL:**
+   - On your GitHub repository page, click the "Code" button, and copy the repository URL.
+
+2. **Open Your Terminal or Command Prompt:**
+   - Navigate to the directory where you want to clone the repository.
+
+3. **Clone the Repository:**
+   - Type `git clone` followed by the repository URL. For example:
+     ```bash
+     git clone https://github.com/your-username/your-repository.git
+     ```
+   - Press Enter to clone the repository to your local machine.
+
+Congratulations! You've just created your first repository, whether for an existing project or a new one, and you're ready to start collaborating.
 
 ## Step 2: Creating a README and .gitignore
 
