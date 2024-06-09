@@ -12,11 +12,11 @@ A repository, or repo, is a collection of files and directories along with the v
 
 ## Commit
 
-A commit is a snapshot of your project at a specific point in time. It records changes to the repository. Think of it as a 'save' function - you can revert changes back to a previous save at any time. Commits are visible to all team members, so it's important to make them meaningful. Commits tend to be accompanied by a descriptive message, which allows you and other team members to see what changes have been made in this save.
+A commit is a snapshot of your project at a specific point in time. It records changes to the repository. Think of it as a 'save' function - you can revert changes back to a previous save at any time. Commits tend to be accompanied by a descriptive message, which allows you and other team members to see what changes have been made in this save. Commit messages are visible to all team members, so it's important to make them meaningful.
 
 ## Remote
 
-A remote is a connection to a repository on a server. GitHub is a common remote repository hosting service. Think of the remote repository as the main, original or master version - it's the version that everyone has access to.
+A remote is a connection to a repository on a server. GitHub is a common remote repository hosting service. Think of the remote repository as the main, original or master version of a project - it's the version that everyone has access to.
 
 ## Clone
 
@@ -30,7 +30,7 @@ All repositories have a `main` or `master` branch. Git allows you to create copi
 
 ## Pushing / Pulling
 
-When working with different versions of the same repository, push and pull are the verbs describing the direction you'd like a change you've made to go. For example, when you want to upload some changes you've made locally to the repository, you `push` changes up to the remote repository stored on GitHub. When you want to fetch the latest version of the repository to your local system, you `pull` these changes from the main repo to the copy that's stored on your computer.
+When working with different versions of the same repository, push and pull are the verbs describing the direction you'd like the a change you've made to go. When you want to upload some changes you've made locally to the repository, you `push` changes up to the remote repository stored on GitHub. When you want to fetch the latest version of the repository to your local system, you `pull` these changes from the main repo to the copy that's stored on your computer.
 
 ## Pull Request (PR)
 
@@ -40,17 +40,18 @@ If there are any conflicts that Git can't easily merge, these will be flagged at
 
 ## Basic Git Commands
 
-You operate Git through the Anaconda command line. In the directory your repository has been downloaded to, you can run the following commands.
+You operate Git through the command line. Here are some basic commands:
 
 - `git init`: Run this in your local directory to initialise a new Git repository.
-- `git clone <repository_url>`: Run this in your local directory to creates a local copy of a remote repository.
+- `git clone <repository_url>`: Run this in your local directory to create a local copy of a remote repository.
 - `git add <file>`: Adds changes you've made to the 'staging area' in preparation for a commit.
 - `git commit -m "Your message"`: Saves changes to the repository with a descriptive message.
 - `git status`: Shows the status of changes as untracked, modified, or staged.
-- `git push`: Pushes changes from a local repository to a remote repository. e.g. `git push origin main` pushes your changes to the main branch or the remote repository.
-- `git pull`: Fetches changes from a remote repository and merges them into the current branch. e.g. `git pull origin main` will get the most recent version of the main branch onto your local computer.
+- `git push <remote> <branch>`: Pushes changes from a local repository to a remote repository. e.g. `git push origin main` pushes your changes to the main branch of the origin - usually the remote repository.
+- `git pull`<remote> <branch>: Fetches changes from a remote repository and merges them into the current branch. e.g. `git pull origin main` will get the most recent version of the main branch onto your local computer.
 - `git branch`: Lists all branches in the repository.
 - `git checkout <branch_name>`: Switches to the specified branch.
+- `git checkout -B <new_branch_name>`: Creates a new branch and switches to it. 
 - `git merge <branch_name>`: Combines changes from the specified branch into the current branch.
 
 
