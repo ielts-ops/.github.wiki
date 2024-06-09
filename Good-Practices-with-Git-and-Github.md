@@ -6,11 +6,11 @@ When working on a project, it's good practice to create and use branches for you
 
 ## Managing Sensitive Information
 
-Even in private repositories, it's crucial not to hardcode sensitive information like API keys, passwords and confidential data directly into your code. Instead, consider using a dotenv file to store such information securely. Check out [this guide](https://link-to-guide-on-installing-python-dotenv) for instructions on installing and using python-dotenv.
+Even in private repositories, it's crucial not to hardcode sensitive information like API keys, passwords and confidential data directly into your code. Instead, store this information separately and including this file in your gitignore file so it's not included in the codebase. Check out [this guide](https://github.com/ielts-ops/.github/wiki/Dotenv-and-Protecting-Sensitive-Information) for instructions on using ENV files and using python-dotenv.
 
 ## Understanding Gitignore
 
-Gitignore is a file that allows you to specify files or directories that should be ignored by Git. This is particularly useful for excluding files like API keys, passwords, logs, temporary files, or files containing sensitive information from being tracked by version control. Listing files and directories in the gitignore file means that when you upload (push) to Github, these are not uploaded. When creating a repository, Github has a robust template for Python projects - but be sure to add in anything containing confidential information.
+Gitignore is a file that allows you to specify files or directories that should be ignored by Git. This is particularly useful for excluding files like API keys, passwords, logs, temporary files, or files containing sensitive information from being tracked by version control. Listing files and directories in the gitignore file means that when you upload (push) to Github, these are not uploaded. When creating a repository, Github has a robust template for Python projects - but be sure to add in any custom entries specific to your project that contain confidential information.
 
 ## Crafting a README
 
