@@ -53,4 +53,4 @@ GitHub integrates with many continuous integration (CI) tools, which automatical
 - **Easier Onboarding**: New team members can quickly get up to speed by reviewing the project's history and documentation on GitHub.
 - **Enhanced Productivity**: Automation tools available on GitHub, like CI, help reduce manual work and keep your project running smoothly.
 
-By using GitHub, your team can work together more effectively, maintain higher code quality, and ensure that your projects are well-organized and backed up.
+By using GitHub, our team can work together more effectively, maintain higher code quality, and ensure that your projects are well-organized and backed up.
